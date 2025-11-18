@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Protato Fries — Crispy & Cozy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --accent:#ffb400;
+      --dark:#222;
+      --muted:#666;
+      --bg:#fff8ef;
+      --card:#fff;
+      --glass: rgba(255,255,255,0.75);
+      font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#fff);color:var(--dark);}
+    header{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;background:transparent;position:sticky;top:0;backdrop-filter:blur(6px);z-index:20}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#ffd98a,#ff8a00);display:flex;align-items:center;justify-content:center;font-weight:700;color:#5a2c00;font-size:26px;box-shadow:0 6px 18px rgba(255,130,0,0.18)}
+    nav a{margin:0 10px;color:var(--dark);text-decoration:none;font-weight:600}
+    .container{max-width:1100px;margin:30px auto;padding:0 20px}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:28px;align-items:center;padding:28px;background:linear-gradient(90deg, rgba(255,180,60,0.08), rgba(255,180,60,0.02));border-radius:18px}
+    .hero h1{margin:0;font-size:38px}
+    .hero p{color:var(--muted);margin-top:10px}
+    .cta{margin-top:18px}
+    .btn{background:var(--accent);border:none;padding:12px 18px;border-radius:12px;font-weight:700;cursor:pointer}
+
+    /* Best sellers */
+    .section{margin-top:30px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:var(--card);padding:16px;border-radius:14px;box-shadow:0 6px 18px rgba(34,34,34,0.06);display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+    .card img{width:120px;height:120px;object-fit:cover;border-radius:12px}
+    .price{color:var(--accent);font-weight:700}
+
+    /* About, Why, Services */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    ul{padding-left:18px}
+
+    /* Reviews slider */
+    .reviews{position:relative;padding:18px}
+    .review{min-height:120px;padding:16px;border-radius:12px;background:var(--glass);box-shadow:0 6px 14px rgba(0,0,0,0.06);display:flex;flex-direction:column;gap:8px}
+    .reviewer{display:flex;align-items:center;gap:12px}
+    .avatar{width:54px;height:54px;border-radius:50%;background:#ffd9b3;display:flex;align-items:center;justify-content:center;font-weight:700}
+    .controls{display:flex;gap:8px;justify-content:center;margin-top:12px}
+
+    /* Contact */
+    form{display:grid;gap:12px}
+    input,textarea{padding:10px;border-radius:10px;border:1px solid #eee}
+    footer{margin:40px 0;padding:20px 0;text-align:center;color:var(--muted)}
+
+    /* Responsive */
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .two-col{grid-template-columns:1fr}
+    }
+    @media(max-width:520px){
+      .grid{grid-template-columns:1fr}
+      header{padding:12px}
+    }
+    section{scroll-margin-top:120px;}
+</style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">P</div>
+      <div>
+        <div style="font-weight:700">Protato Fries</div>
+        <div style="font-size:12px;color:var(--muted)">Crispy. Golden. Addictive.</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#best-seller">Best Seller</a>
+      <a href="#about">About</a>
+      <a href="#why">Why Us</a>
+      <a href="#services">Service</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a href="#location">Location</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Welcome to <span style="color:var(--accent)">Protato Fries</span></h1>
+        <p>Small local fries shop serving handcrafted, double-fried potato goodness with signature sauces and seasonal flavors.</p>
+        <div class="cta"><button class="btn">Order Now</button></div>
+        <p style="margin-top:14px;color:var(--muted)"><strong>Open:</strong> Daily 11:00 AM — 10:00 PM</p>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:14px">
+        <img src="https://images.unsplash.com/photo-1604908177114-3c4cda9b4acd?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&cs=tinysrgb'" alt="fries" style="width:100%;border-radius:12px;object-fit:cover;height:260px">
+        <div style="display:flex;gap:10px">
+          <div style="flex:1;background:var(--card);padding:12px;border-radius:10px;text-align:center">Pickup</div>
+          <div style="flex:1;background:var(--card);padding:12px;border-radius:10px;text-align:center">Delivery</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="best-seller" class="section">
+      <h2>Our Best Sellers</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&cs=tinysrgb'" alt="cheese fries">
+          <div style="font-weight:700">Cheesy Protato</div>
+          <div class="price">₱129</div>
+          <div style="font-size:13px;color:var(--muted)">Melted cheddar & crispy herbs</div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&cs=tinysrgb'" alt="truffle fries">
+          <div style="font-weight:700">Truffle Kiss</div>
+          <div class="price">₱159</div>
+          <div style="font-size:13px;color:var(--muted)">Truffle oil, parmesan, garlic</div>
+        </div>
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&cs=tinysrgb" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=800&auto=format&fit=crop&cs=tinysrgb'" alt="loaded fries">
+          <div style="font-weight:700">Loaded Protato</div>
+          <div class="price">₱189</div>
+          <div style="font-size:13px;color:var(--muted)">Bacon bits, jalapeño & sauce</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Protato Fries</h2>
+      <p style="color:var(--muted);max-width:80%">Protato Fries started as a neighborhood favorite with a simple mission: make exceptionally crispy fries using high-quality potatoes, clever seasoning, and a smile. We focus on consistency, tasty sauces, and friendly service — perfect for a quick snack or a relaxed hangout.</p>
+    </section>
+
+    <section id="why" class="section">
+      <div>
+        <h3>Why Choose Us</h3>
+        <ul>
+          <li>Double-fried for extra crunch</li>
+          <li>Fresh, locally-sourced potatoes</li>
+          <li>Signature handmade sauces</li>
+          <li>Fast pickup & reliable delivery</li>
+        </ul>
+      </div>
+      <div>
+        <section id="services">
+        <h3>Our Service</h3>
+        <p style="color:var(--muted)">We offer flexible ordering (walk-in, phone, online), party trays for events, and catering for small gatherings. Every order is prepared to be enjoyed hot — we keep packaging minimal and eco-aware.</p>
+        </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <h2>Customer Reviews</h2>
+      <div class="reviews" style="margin-top:12px">
+        <div id="review-track" style="display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:12px;overflow:hidden">
+          <div class="review">
+            <div class="reviewer"><div class="avatar">KM</div><div><strong>Kelvin M.</strong><div style="font-size:12px;color:var(--muted)">Verified buyer</div></div></div>
+            <p>Best fries in town — crispy, flavorful and quick delivery. My go-to late-night snack!</p>
+          </div>
+          <div class="review">
+            <div class="reviewer"><div class="avatar">AA</div><div><strong>Ana A.</strong><div style="font-size:12px;color:var(--muted)">Regular</div></div></div>
+            <p>Loved the Truffle Kiss. Subtle and not overpowering. Friendly staff too.</p>
+          </div>
+          <div class="review">
+            <div class="reviewer"><div class="avatar">RJ</div><div><strong>R. James</strong><div style="font-size:12px;color:var(--muted)">First time</div></div></div>
+            <p>Ordered a Loaded Protato for the family — everyone finished their plates. Highly recommend.</p>
+          </div>
+        </div>
+        <div class="controls">
+          <button onclick="prevReview()" aria-label="Previous">◀</button>
+          <button onclick="nextReview()" aria-label="Next">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <div class="two-col" style="align-items:start;margin-top:12px">
+        <div>
+          <form onsubmit="event.preventDefault();alert('Thanks — we will get back to you!')">
+            <input type="text" placeholder="Your name" required />
+            <input type="email" placeholder="Email" required />
+            <input type="text" placeholder="Phone (optional)" />
+            <textarea rows="4" placeholder="Message / Order details"></textarea>
+            <button class="btn" type="submit" style="width:140px">Send</button>
+          </form>
+        </div>
+        <div style="color:var(--muted)">
+          <p><strong>Phone:</strong> +63 912 345 6789</p>
+          <p><strong>Email:</strong> hello@protatofries.ph</p>
+          <p><strong>Hours:</strong> Daily 11:00 — 22:00</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="location" class="section">
+      <h2>Our Location</h2>
+      <p style="color:var(--muted)">Find us on the map below. If you want the map centered on your exact shop address, replace the query in the embed URL with your full address or place ID.</p>
+      <div style="margin-top:12px;border-radius:12px;overflow:hidden;box-shadow:0 8px 22px rgba(0,0,0,0.08)">
+        <!-- Simple, shareable Google Maps embed using a query. Replace the q= value with your address or business name if needed. -->
+        <iframe
+          title="Protato Fries Location"
+          src="https://www.google.com/maps?q=Protato+Fries&output=embed"
+          width="100%" height="420" style="border:0;display:block"></iframe>
+      </div>
+    </section>
+
+
+    <footer>
+      <div>© <strong>Protato Fries 2025</strong> — Made with Love</div>
+    </footer>
+  </main>
+
+  <script>
+    // Simple review carousel logic
+    const track = document.getElementById('review-track');
+    let index = 0;
+    function updateTrack(){
+      track.style.transform = `translateX(${index * -100}%)`;
+      track.style.transition = 'transform 400ms ease';
+    }
+    function nextReview(){
+      const count = track.children.length;
+      index = (index + 1) % count;
+      updateTrack();
+    }
+    function prevReview(){
+      const count = track.children.length;
+      index = (index - 1 + count) % count;
+      updateTrack();
+    }
+    // Auto-advance
+    setInterval(nextReview,6000);
+  </script>
+</body>
+</html>
